@@ -1,5 +1,26 @@
-# -leetcode-
-34_first_and_last_position.py
+# Data Structures & Algorithms — LeetCode Solutions (Python)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/DSA-Arrays%20%7C%20Strings%20%7C%20Stacks%20%7C%20DP-0EA5E9?style=for-the-badge" alt="DSA Topics"/>
+</p>
+
+Curated Python solutions to LeetCode algorithmic problems synced via LeetHub, organized by problem number and data structure / algorithmic pattern.
+
+## 📂 Repository Highlights
+- **22+ Solved LeetCode Problems** organized in `XXXX-problem-slug/` folders with problem prompts and Python implementations.
+- **Core Algorithmic Areas:** Arrays, Two Pointers, Hash Tables, Monotonic Stacks, Binary Search, Dynamic Programming, String Manipulation, Trie, and Bit Manipulation.
+- **Additional Practice Exercises:** Root-level recursion practice (`fibonacci_recursion-1.py`) and introductory exercises (`leetcode/`).
+
+## ▶️ Running Any Solution Locally
+```bash
+git clone https://github.com/Manikanta321114/-leetcode-.git
+cd -leetcode-
+python --version
+```
+
+---
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
